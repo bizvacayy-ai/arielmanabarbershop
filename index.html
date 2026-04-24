@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ariel & Mana Barber Shop — Fresh fades, classic shaves, and neighborhood tradition at 3667 Broadway, Harlem NYC. Call (646) 807-5557." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <title>Ariel & Mana Barber Shop — 3667 Broadway, Harlem NYC</title>
+
+  <!-- Favicon (inline SVG, A&M monogram) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='10' fill='%230a0a0a'/><text x='32' y='44' font-family='Georgia,serif' font-size='30' font-weight='600' fill='%23d4af37' text-anchor='middle'>A%26M</text></svg>" />
+  <link rel="apple-touch-icon" href="assets/shopfront.jpg" />
+
+  <!-- Open Graph / Social sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ariel & Mana Barber Shop — Harlem, NYC" />
+  <meta property="og:description" content="Fresh fades, classic shaves, and neighborhood tradition at 3667 Broadway. Call (646) 807-5557 or message on WhatsApp." />
+  <meta property="og:image" content="assets/shopfront.jpg" />
+  <meta property="og:image:width" content="1600" />
+  <meta property="og:image:height" content="1600" />
+  <meta property="og:locale" content="es_US" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Ariel & Mana Barber Shop — Harlem, NYC" />
+  <meta name="twitter:description" content="Fresh fades, classic shaves, and neighborhood tradition at 3667 Broadway." />
+  <meta name="twitter:image" content="assets/shopfront.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader__inner">
+      <div class="preloader__monogram">
+        <span class="pm-letter">A</span>
+        <span class="pm-amp">&amp;</span>
+        <span class="pm-letter">M</span>
+      </div>
+      <div class="preloader__subtitle">BARBERSHOP · EST. HARLEM</div>
+      <div class="preloader__bar"><div class="preloader__bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo" aria-label="Ariel &amp; Mana Barbershop">
+        <span class="logo__mark">A<span class="logo__amp">&amp;</span>M</span>
+        <span class="logo__word">Ariel &amp; Mana</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#about" data-en="The Shop" data-es="El Salón">The Shop</a>
+        <a href="#services" data-en="Services" data-es="Servicios">Services</a>
+        <a href="#craft" data-en="Craft" data-es="Oficio">Craft</a>
+        <a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a>
+        <a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a>
+        <a href="#visit" data-en="Visit" data-es="Visítanos">Visit</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Toggle language">
+          <span class="lang-toggle__pill"></span>
+          <span class="lang-toggle__opt" data-lang="es">ES</span>
+          <span class="lang-toggle__opt" data-lang="en">EN</span>
+        </button>
+        <a href="#book" class="btn btn--gold btn--sm" data-en="Book Now" data-es="Reservar">Book Now</a>
+        <button class="nav__burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <video class="hero__video" autoplay muted loop playsinline preload="auto" poster="assets/interior.jpg">
+      <source src="assets/hero.mp4" type="video/mp4" />
+    </video>
+    <div class="hero__overlay"></div>
+    <div class="hero__grain"></div>
+
+    <div class="hero__content">
+      <div class="hero__eyebrow">
+        <span class="hero__eyebrow-line"></span>
+        <span class="hero__eyebrow-text" data-en="EST. HARLEM · 3667 BROADWAY" data-es="HARLEM · 3667 BROADWAY">EST. HARLEM · 3667 BROADWAY</span>
+        <span class="hero__eyebrow-line"></span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="hero__line">
+          <span class="hero__word" data-en="Ariel" data-es="Ariel">Ariel</span>
+        </span>
+        <span class="hero__line hero__line--amp"><span class="hero__word">&amp;</span></span>
+        <span class="hero__line">
+          <span class="hero__word" data-en="Mana" data-es="Mana">Mana</span>
+        </span>
+      </h1>
+
+      <div class="hero__sub" data-en="Barbershop" data-es="Barbería">Barbershop</div>
+
+      <p class="hero__tagline"
+         data-en="Precision cuts, classic shaves, and the warmth of a neighborhood that treats you like family."
+         data-es="Cortes de precisión, afeitados clásicos y la calidez de un barrio que te trata como familia.">
+        Precision cuts, classic shaves, and the warmth of a neighborhood that treats you like family.
+      </p>
+
+      <div class="hero__cta">
+        <a href="#book" class="btn btn--gold" data-en="Reserve Your Chair" data-es="Reserva tu Silla">
+          <span class="btn__txt">Reserve Your Chair</span>
+          <span class="btn__arrow">→</span>
+        </a>
+        <a href="#services" class="btn btn--ghost" data-en="Our Services" data-es="Nuestros Servicios">Our Services</a>
+      </div>
+
+      <div class="hero__stats">
+        <div class="stat"><span class="stat__num" data-count="15">0</span><span class="stat__lbl" data-en="Years" data-es="Años">Years</span></div>
+        <div class="stat"><span class="stat__num" data-count="20000">0</span><span class="stat__lbl" data-en="Cuts" data-es="Cortes">Cuts</span></div>
+        <div class="stat"><span class="stat__num" data-count="5">0</span><span class="stat__lbl" data-en="★ Rating" data-es="★ Reseñas">★ Rating</span></div>
+      </div>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll">
+      <span class="hero__scroll-text" data-en="Scroll" data-es="Desliza">Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </a>
+
+    <!-- Barber pole decoration -->
+    <div class="barber-pole" aria-hidden="true">
+      <div class="barber-pole__cap"></div>
+      <div class="barber-pole__tube"><div class="barber-pole__stripes"></div></div>
+      <div class="barber-pole__cap"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Classic Cuts</span><span class="dot">✦</span>
+      <span>Hot Towel Shaves</span><span class="dot">✦</span>
+      <span>Beard Sculpting</span><span class="dot">✦</span>
+      <span>Kids Welcome</span><span class="dot">✦</span>
+      <span>Walk-ins & Reservations</span><span class="dot">✦</span>
+      <span>Since Day One</span><span class="dot">✦</span>
+      <span>Classic Cuts</span><span class="dot">✦</span>
+      <span>Hot Towel Shaves</span><span class="dot">✦</span>
+      <span>Beard Sculpting</span><span class="dot">✦</span>
+      <span>Kids Welcome</span><span class="dot">✦</span>
+      <span>Walk-ins & Reservations</span><span class="dot">✦</span>
+      <span>Since Day One</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__media reveal">
+        <div class="about__media-frame">
+          <img src="assets/shopfront.jpg" alt="Ariel & Mana Barber Shop — 3667 Broadway storefront" />
+          <div class="about__media-tag">
+            <span data-en="Our shop · Broadway" data-es="Nuestro salón · Broadway">Nuestro salón · Broadway</span>
+          </div>
+        </div>
+        <div class="about__media-accent"></div>
+      </div>
+
+      <div class="about__copy reveal">
+        <div class="section-eyebrow"><span data-en="Our Story" data-es="Nuestra Historia">Our Story</span></div>
+        <h2 class="section-title"
+            data-en="More than a barbershop — a neighborhood institution."
+            data-es="Más que una barbería — una institución del barrio.">
+          More than a barbershop — a neighborhood institution.
+        </h2>
+        <p class="section-lead"
+           data-en="On the corner of 151st and 152nd St Broadway, Ariel & Mana has become the go-to chair for Harlem's sharpest looks. Fresh fades, clean lineups, hot-towel shaves — served with music, laughter, and the kind of welcome only real neighborhood shops still offer."
+           data-es="En la esquina de 151 y 152 de Broadway, Ariel & Mana se ha convertido en la silla preferida de Harlem. Fades frescos, perfilados limpios, afeitados con toalla caliente — servidos con música, risas, y la bienvenida que solo un verdadero salón de barrio ofrece.">
+          En la esquina de 151 y 152 de Broadway, Ariel & Mana se ha convertido en la silla preferida de Harlem. Fades frescos, perfilados limpios, afeitados con toalla caliente — servidos con música, risas, y la bienvenida que solo un verdadero salón de barrio ofrece.
+        </p>
+
+        <ul class="about__list">
+          <li><span class="about__bullet">01</span><span data-en="Master barbers with 15+ years of experience" data-es="Barberos maestros con más de 15 años de experiencia">Master barbers with 15+ years of experience</span></li>
+          <li><span class="about__bullet">02</span><span data-en="Premium tools, impeccable hygiene, zero compromise" data-es="Herramientas premium, higiene impecable, cero compromisos">Premium tools, impeccable hygiene, zero compromise</span></li>
+          <li><span class="about__bullet">03</span><span data-en="Dominican-rooted craftsmanship, New York energy" data-es="Oficio con raíces dominicanas, energía neoyorquina">Dominican-rooted craftsmanship, New York energy</span></li>
+        </ul>
+
+        <div class="about__signature">
+          <img src="assets/flag.png" alt="Dominican pride" class="about__flag" />
+          <div>
+            <div class="about__sig-name">Ariel &amp; Mana</div>
+            <div class="about__sig-role" data-en="Master Barbers & Owners" data-es="Barberos Maestros y Propietarios">Master Barbers &amp; Owners</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span data-en="The Menu" data-es="El Menú">The Menu</span></div>
+        <h2 class="section-title"
+            data-en="Services, sharpened to perfection."
+            data-es="Servicios, afilados a la perfección.">
+          Services, sharpened to perfection.
+        </h2>
+        <p class="section-lead"
+           data-en="Every service is tailored — no templates, no shortcuts. Just the cut you came for, done the way it should be done."
+           data-es="Cada servicio es a la medida — sin plantillas, sin atajos. Solo el corte que viniste a buscar, hecho como se debe.">
+          Every service is tailored — no templates, no shortcuts. Just the cut you came for, done the way it should be done.
+        </p>
+      </div>
+
+      <div class="services__grid">
+        <article class="svc reveal">
+          <div class="svc__num">01</div>
+          <h3 class="svc__title" data-en="Fade / Shave" data-es="Fade / Afeitado">Fade / Afeitado</h3>
+          <p class="svc__desc" data-en="Clean fade paired with a precise shave. A fresh reset from top to chin." data-es="Fade limpio con un afeitado preciso. Un reset fresco desde la cabeza hasta el mentón.">Fade limpio con un afeitado preciso. Un reset fresco desde la cabeza hasta el mentón.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$30</span>
+            <span class="svc__time" data-en="40 min" data-es="40 min">40 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc svc--featured reveal">
+          <div class="svc__num">02</div>
+          <div class="svc__badge" data-en="Most loved" data-es="Más popular">Más popular</div>
+          <h3 class="svc__title" data-en="Skifade" data-es="Skifade">Skifade</h3>
+          <p class="svc__desc" data-en="Shaved-skin blend, seamless transition. The cleanest fade in the house." data-es="Degradado al rape, transición impecable. El fade más limpio de la casa.">Degradado al rape, transición impecable. El fade más limpio de la casa.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$50</span>
+            <span class="svc__time" data-en="50 min" data-es="50 min">50 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc__num">03</div>
+          <h3 class="svc__title" data-en="Kids Haircut" data-es="Corte Infantil">Corte Infantil</h3>
+          <p class="svc__desc" data-en="Patient, friendly, and fresh. Lollipop at the end — always." data-es="Paciente, amigable y fresco. Paleta al final — siempre.">Paciente, amigable y fresco. Paleta al final — siempre.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$35</span>
+            <span class="svc__time" data-en="30 min" data-es="30 min">30 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc__num">04</div>
+          <h3 class="svc__title" data-en="Beard & Shape Up" data-es="Barba y Perfilado">Barba y Perfilado</h3>
+          <p class="svc__desc" data-en="Sculpted beard and crisp lineup. Warm oils, clean finish." data-es="Barba esculpida y perfilado nítido. Aceites tibios, acabado limpio.">Barba esculpida y perfilado nítido. Aceites tibios, acabado limpio.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$40</span>
+            <span class="svc__time" data-en="35 min" data-es="35 min">35 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc__num">05</div>
+          <h3 class="svc__title" data-en="Haircut, Skin & Eyebrows" data-es="Corte, Skin y Cejas">Corte, Skin y Cejas</h3>
+          <p class="svc__desc" data-en="Full treatment — precision cut, skin fade, and eyebrow detail. The works." data-es="Tratamiento completo — corte de precisión, skin fade y detalle de cejas. Todo incluido.">Tratamiento completo — corte de precisión, skin fade y detalle de cejas. Todo incluido.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$70</span>
+            <span class="svc__time" data-en="75 min" data-es="75 min">75 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc reveal">
+          <div class="svc__num">06</div>
+          <h3 class="svc__title" data-en="Ceasar" data-es="Ceasar">Ceasar</h3>
+          <p class="svc__desc" data-en="Classic Ceasar cut. Short on top, clean lineup, timeless." data-es="Corte Ceasar clásico. Corto arriba, perfilado limpio, atemporal.">Corte Ceasar clásico. Corto arriba, perfilado limpio, atemporal.</p>
+          <div class="svc__meta">
+            <span class="svc__price">$20</span>
+            <span class="svc__time" data-en="25 min" data-es="25 min">25 min</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+
+        <article class="svc svc--more reveal">
+          <div class="svc__num">+</div>
+          <h3 class="svc__title" data-en="& More Services" data-es="Y Más Servicios">Y Más Servicios</h3>
+          <p class="svc__desc"
+             data-en="Touch-ups, custom styles, designs, and more — ask your barber what we can do for you."
+             data-es="Retoques, estilos personalizados, diseños y más — pregunta a tu barbero qué podemos hacer por ti.">
+            Retoques, estilos personalizados, diseños y más — pregunta a tu barbero qué podemos hacer por ti.
+          </p>
+          <div class="svc__meta">
+            <span class="svc__price" data-en="Ask us" data-es="Consulta">Consulta</span>
+          </div>
+          <a href="#book" class="svc__arrow" aria-label="Reservar">→</a>
+        </article>
+      </div>
+
+      <div class="services__foot reveal">
+        <a href="#book" class="btn btn--gold">
+          <span class="btn__txt" data-en="Book Your Service" data-es="Reserva tu Servicio">Book Your Service</span>
+          <span class="btn__arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT / TOOLS -->
+  <section class="craft section" id="craft">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span data-en="The Craft" data-es="El Oficio">The Craft</span></div>
+        <h2 class="section-title"
+            data-en="The tools behind the cut."
+            data-es="Las herramientas detrás del corte.">
+          The tools behind the cut.
+        </h2>
+        <p class="section-lead"
+           data-en="We don't cut corners, and we don't cut with anything less than the best. Each tool is chosen for one reason — it performs."
+           data-es="No tomamos atajos, y no cortamos con nada menos que lo mejor. Cada herramienta se elige por una razón — rinde.">
+          We don't cut corners, and we don't cut with anything less than the best. Each tool is chosen for one reason — it performs.
+        </p>
+      </div>
+
+      <div class="craft__grid">
+        <div class="tool reveal">
+          <div class="tool__media"><img src="assets/scissors.png" alt="Japanese shears" /></div>
+          <div class="tool__body">
+            <div class="tool__num">Nº 01</div>
+            <h3 class="tool__title" data-en="Japanese Shears" data-es="Tijeras Japonesas">Japanese Shears</h3>
+            <p class="tool__desc" data-en="Hand-forged 440C stainless steel. Whisper-quiet, razor-true." data-es="Acero 440C forjado a mano. Silenciosas y precisas como una navaja.">Hand-forged 440C stainless steel. Whisper-quiet, razor-true.</p>
+          </div>
+        </div>
+
+        <div class="tool reveal">
+          <div class="tool__media"><img src="assets/clippers.png" alt="Professional clippers" /></div>
+          <div class="tool__body">
+            <div class="tool__num">Nº 02</div>
+            <h3 class="tool__title" data-en="Pro Clippers" data-es="Máquinas Pro">Pro Clippers</h3>
+            <p class="tool__desc" data-en="Torque where it matters. The engine behind every flawless fade." data-es="Torque donde importa. El motor detrás de cada fade impecable.">Torque where it matters. The engine behind every flawless fade.</p>
+          </div>
+        </div>
+
+        <div class="tool reveal">
+          <div class="tool__media"><img src="assets/razor.webp" alt="Straight razor" /></div>
+          <div class="tool__body">
+            <div class="tool__num">Nº 03</div>
+            <h3 class="tool__title" data-en="Straight Razor" data-es="Navaja Recta">Straight Razor</h3>
+            <p class="tool__desc" data-en="Carbon steel and walnut. Patience, pressure, and the perfect angle." data-es="Acero al carbón y nogal. Paciencia, presión y el ángulo perfecto.">Carbon steel and walnut. Patience, pressure, and the perfect angle.</p>
+          </div>
+        </div>
+
+        <div class="tool reveal">
+          <div class="tool__media"><img src="assets/brush.jpg" alt="Neck duster brush" /></div>
+          <div class="tool__body">
+            <div class="tool__num">Nº 04</div>
+            <h3 class="tool__title" data-en="Neck Duster" data-es="Cepillo de Cuello">Neck Duster</h3>
+            <p class="tool__desc" data-en="Soft bristle, wood handle. The small touch that tells you it's done." data-es="Cerda suave, mango de madera. El detalle que te dice que terminó.">Soft bristle, wood handle. The small touch that tells you it's done.</p>
+          </div>
+        </div>
+
+        <div class="tool tool--wide reveal">
+          <div class="tool__media tool__media--chair"><img src="assets/chair.png" alt="Barber chair" /></div>
+          <div class="tool__body">
+            <div class="tool__num">Nº 05</div>
+            <h3 class="tool__title" data-en="The Chair" data-es="La Silla">The Chair</h3>
+            <p class="tool__desc"
+               data-en="Full-grain leather. Chrome hydraulic base. The throne where classic haircuts are born — comfort built for the long conversations that make a barbershop feel like home."
+               data-es="Cuero full-grain. Base hidráulica cromada. El trono donde nacen los cortes clásicos — comodidad diseñada para las largas conversaciones que hacen que una barbería se sienta como en casa.">
+              Full-grain leather. Chrome hydraulic base. The throne where classic haircuts are born — comfort built for the long conversations that make a barbershop feel like home.
+            </p>
+          </div>
+        </div>
+
+        <p class="craft__more reveal"
+           data-en="...and many more premium tools in the shop — all chosen for precision and performance."
+           data-es="...y muchas más herramientas premium en el salón — todas elegidas por precisión y rendimiento.">
+          ...y muchas más herramientas premium en el salón — todas elegidas por precisión y rendimiento.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span data-en="The Space" data-es="El Espacio">The Space</span></div>
+        <h2 class="section-title"
+            data-en="Step inside."
+            data-es="Pasa adentro.">
+          Step inside.
+        </h2>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--big reveal">
+          <img src="assets/storefront.jpg" alt="Ariel & Mana storefront on Broadway" />
+          <div class="gallery__caption">
+            <span class="gallery__caption-num">01</span>
+            <span class="gallery__caption-text" data-en="The storefront · 3667 Broadway" data-es="La fachada · 3667 Broadway">The storefront · 3667 Broadway</span>
+          </div>
+        </div>
+        <div class="gallery__item reveal">
+          <img src="assets/interior.jpg" alt="Interior view of the shop" />
+          <div class="gallery__caption">
+            <span class="gallery__caption-num">02</span>
+            <span class="gallery__caption-text" data-en="The floor" data-es="El salón">The floor</span>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--video reveal" id="galleryVideoWrap">
+          <video src="assets/hero.mp4" id="galleryVideo" muted loop playsinline autoplay></video>
+          <button class="gallery__mute-btn" id="galleryMuteBtn" aria-label="Activar sonido">🔇</button>
+          <div class="gallery__caption">
+            <span class="gallery__caption-num">03</span>
+            <span class="gallery__caption-text" data-en="The energy" data-es="La vibra">La vibra</span>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--kids reveal">
+          <img src="assets/kids-cut.jpg" alt="Barber giving a kid a fresh haircut at Ariel & Mana" />
+          <div class="gallery__caption">
+            <span class="gallery__caption-num">04</span>
+            <span class="gallery__caption-text" data-en="Kids welcome" data-es="Los peques también">Los peques también</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews section" id="reviews">
+    <div class="reviews__bg" aria-hidden="true"></div>
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="section-eyebrow"><span data-en="The Word" data-es="La Voz">The Word</span></div>
+        <h2 class="section-title"
+            data-en="Straight from the chair."
+            data-es="Directo desde la silla.">
+          Straight from the chair.
+        </h2>
+        <div class="reviews__rating reveal">
+          <div class="stars stars--big">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          </div>
+          <div class="reviews__rating-text">
+            <strong>5.0</strong>
+            <span data-en="based on dozens of 5-star reviews" data-es="basado en decenas de reseñas 5 estrellas">based on dozens of 5-star reviews</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="reviews__grid">
+        <figure class="review reveal">
+          <div class="review__quote">“</div>
+          <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote>
+            Ariel and Mana are the best! Fresh cuts and very friendly. This shop is more than a barbershop. This is a neighborhood institution!
+          </blockquote>
+          <figcaption>
+            <div class="review__avatar">C</div>
+            <div>
+              <div class="review__name">Carl</div>
+              <div class="review__role" data-en="Regular · Harlem" data-es="Cliente regular · Harlem">Regular · Harlem</div>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="review review--featured reveal">
+          <div class="review__quote">“</div>
+          <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote>
+            Love this place! Amazing atmosphere, quick and good haircut for an amazing price that you can't go wrong with. Mana is my main guy, but all of them are amazing. 🙏
+          </blockquote>
+          <figcaption>
+            <div class="review__avatar">R</div>
+            <div>
+              <div class="review__name">Rell</div>
+              <div class="review__role" data-en="Regular · NYC" data-es="Cliente regular · NYC">Regular · NYC</div>
+            </div>
+          </figcaption>
+        </figure>
+
+        <figure class="review reveal">
+          <div class="review__quote">“</div>
+          <div class="stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <blockquote>
+            Super comfortable, price, atmosphere, music, delighted with the place.
+          </blockquote>
+          <figcaption>
+            <div class="review__avatar">C</div>
+            <div>
+              <div class="review__name">Carvajal</div>
+              <div class="review__role" data-en="First-timer · converted" data-es="Primera vez · convertido">First-timer · converted</div>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIKTOK PROMO -->
+  <section class="tiktok">
+    <div class="container tiktok__inner reveal">
+      <div class="tiktok__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor">
+          <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5.8 20.1a6.34 6.34 0 0 0 10.86-4.43V8.68a8.16 8.16 0 0 0 4.77 1.52V6.77a4.79 4.79 0 0 1-1.84-.08Z"/>
+        </svg>
+      </div>
+      <div class="tiktok__copy">
+        <div class="tiktok__eyebrow" data-en="Watch us work" data-es="Míranos en acción">Míranos en acción</div>
+        <h3 class="tiktok__title">@estylo.unico1</h3>
+        <p class="tiktok__desc"
+           data-en="Fresh cuts, transformations, and shop vibes — all on TikTok. Follow for the latest from the chair."
+           data-es="Cortes frescos, transformaciones y la vibra del salón — todo en TikTok. Síguenos para lo último desde la silla.">
+          Cortes frescos, transformaciones y la vibra del salón — todo en TikTok. Síguenos para lo último desde la silla.
+        </p>
+      </div>
+      <a href="https://www.tiktok.com/@estylo.unico1" target="_blank" rel="noopener" class="btn btn--gold">
+        <span class="btn__txt" data-en="Follow on TikTok" data-es="Seguir en TikTok">Seguir en TikTok</span>
+        <span class="btn__arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- VISIT / LOCATION -->
+  <section class="visit section" id="visit">
+    <div class="container visit__grid">
+      <div class="visit__copy reveal">
+        <div class="section-eyebrow"><span data-en="Visit the Shop" data-es="Visita el Salón">Visit the Shop</span></div>
+        <h2 class="section-title"
+            data-en="Find us on Broadway."
+            data-es="Búscanos en Broadway.">
+          Find us on Broadway.
+        </h2>
+
+        <div class="visit__card">
+          <div class="visit__row">
+            <div class="visit__icon">📍</div>
+            <div>
+              <div class="visit__lbl" data-en="Address" data-es="Dirección">Address</div>
+              <div class="visit__val">3667 Broadway<br/>New York, NY 10031</div>
+            </div>
+          </div>
+          <div class="visit__row">
+            <div class="visit__icon">🕐</div>
+            <div>
+              <div class="visit__lbl" data-en="Hours" data-es="Horario">Hours</div>
+              <div class="visit__val">
+                <span data-en="Every day · 9:00 am – 9:00 pm" data-es="Todos los días · 9:00 am – 9:00 pm">Todos los días · 9:00 am – 9:00 pm</span>
+              </div>
+            </div>
+          </div>
+          <div class="visit__row">
+            <div class="visit__icon">📞</div>
+            <div>
+              <div class="visit__lbl" data-en="Call / Text" data-es="Llamar / Texto">Call / Text</div>
+              <div class="visit__val"><a href="tel:+16468075557">(646) 807-5557</a></div>
+            </div>
+          </div>
+          <div class="visit__row">
+            <div class="visit__icon">🚆</div>
+            <div>
+              <div class="visit__lbl" data-en="Transit" data-es="Transporte">Transit</div>
+              <div class="visit__val" data-en="1 train to 157 St · Steps from the station" data-es="Tren 1 hasta 157 St · A pasos de la estación">1 train to 157 St · Steps from the station</div>
+            </div>
+          </div>
+        </div>
+
+        <a class="btn btn--gold" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/dir/?api=1&destination=3667+Broadway+New+York+NY+10031">
+          <span class="btn__txt" data-en="Get Directions" data-es="Cómo Llegar">Get Directions</span>
+          <span class="btn__arrow">→</span>
+        </a>
+      </div>
+
+      <div class="visit__map reveal">
+        <iframe
+          title="Ariel & Mana Barbershop Map"
+          loading="lazy"
+          allowfullscreen
+          src="https://www.google.com/maps?q=3667+Broadway,+New+York,+NY+10031&output=embed"></iframe>
+        <div class="visit__map-frame"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOK / CTA -->
+  <section class="book section" id="book">
+    <div class="book__bg" aria-hidden="true"></div>
+    <div class="container book__inner--simple">
+      <div class="book__copy reveal">
+        <div class="section-eyebrow"><span data-en="Reservations" data-es="Reservaciones">Reservaciones</span></div>
+        <h2 class="section-title"
+            data-en="Book your chair."
+            data-es="Reserva tu silla.">
+          Reserva tu silla.
+        </h2>
+        <p class="section-lead"
+           data-en="Give us a call or send us a message on WhatsApp — we'll lock in your time. Walk-ins are always welcome."
+           data-es="Llámanos o envíanos un mensaje por WhatsApp — te apartamos tu hora. Siempre aceptamos sin cita.">
+          Llámanos o envíanos un mensaje por WhatsApp — te apartamos tu hora. Siempre aceptamos sin cita.
+        </p>
+      </div>
+
+      <div class="book__cta reveal">
+        <a href="tel:+16468075557" class="book-card book-card--call">
+          <div class="book-card__icon" aria-hidden="true">📞</div>
+          <div class="book-card__lbl" data-en="Call us" data-es="Llámanos">Llámanos</div>
+          <div class="book-card__num">(646) 807-5557</div>
+          <div class="book-card__sub" data-en="Tap to call now" data-es="Toca para llamar ahora">Toca para llamar ahora</div>
+          <div class="book-card__arrow">→</div>
+        </a>
+
+        <a href="https://wa.me/16468075557" target="_blank" rel="noopener" class="book-card book-card--whatsapp">
+          <div class="book-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="40" height="40" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+            </svg>
+          </div>
+          <div class="book-card__lbl">WhatsApp</div>
+          <div class="book-card__num">(646) 807-5557</div>
+          <div class="book-card__sub" data-en="Send us a message" data-es="Envíanos un mensaje">Envíanos un mensaje</div>
+          <div class="book-card__arrow">→</div>
+        </a>
+      </div>
+
+      <div class="book__walk reveal">
+        <span data-en="Or just walk in — we'll take care of you." data-es="O simplemente llega — te atendemos.">O simplemente llega — te atendemos.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <span class="logo__mark logo__mark--big">A<span class="logo__amp">&amp;</span>M</span>
+        <p data-en="Ariel & Mana Barbershop — Harlem's home for fresh cuts since day one." data-es="Ariel & Mana Barbería — La casa de los cortes frescos en Harlem desde el primer día.">
+          Ariel & Mana Barbershop — Harlem's home for fresh cuts since day one.
+        </p>
+      </div>
+      <div>
+        <h4 data-en="Visit" data-es="Visítanos">Visit</h4>
+        <p>3667 Broadway<br/>New York, NY 10031</p>
+      </div>
+      <div>
+        <h4 data-en="Hours" data-es="Horario">Horario</h4>
+        <p data-en="Every day · 9am – 9pm" data-es="Todos los días · 9am – 9pm">Todos los días · 9am – 9pm</p>
+        <p style="margin-top:10px"><a href="tel:+16468075557">(646) 807-5557</a></p>
+      </div>
+      <div>
+        <h4 data-en="Follow" data-es="Síguenos">Síguenos</h4>
+        <p><a href="https://www.tiktok.com/@estylo.unico1" target="_blank" rel="noopener">TikTok · @estylo.unico1</a></p>
+        <p><a href="https://wa.me/16468075557" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+    </div>
+    <div class="footer__bar container">
+      <span>© <span id="yr"></span> Ariel &amp; Mana Barbershop</span>
+      <span data-en="Cut with pride in Harlem, NY" data-es="Cortado con orgullo en Harlem, NY">Cut with pride in Harlem, NY</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
